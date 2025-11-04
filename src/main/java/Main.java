@@ -1,6 +1,6 @@
 package main;
 
-// Import các lớp từ các package khác
+// Import các lớp từ các package khác.
 import models.Advisor;
 import models.Student;
 import models.Teacher;
